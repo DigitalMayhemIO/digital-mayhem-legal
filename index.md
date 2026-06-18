@@ -1,6 +1,6 @@
 # Privacy Policy — Global Tracking
 
-**Last updated:** [DATE]
+**Last updated:** June 18, 2026
 
 This Privacy Policy describes how Digital Mayhem IO, LLC ("we," "us," or "our")
 collects, uses, and protects information in connection with the **Global Tracking**
@@ -12,8 +12,8 @@ merchant ("you") agrees to this Policy.
 Global Tracking is developed and operated by:
 
 **Digital Mayhem IO, LLC**
-[BUSINESS ADDRESS]
-Contact: [SUPPORT EMAIL]
+1025 S Sherbourne Dr, Unit 4, Los Angeles, CA 90035
+Contact: admin@digitalmayhem.vip
 
 Digital Mayhem IO, LLC is the data controller for the limited information the App
 processes, as described below.
@@ -72,7 +72,7 @@ We host the App and its data with the following service providers, who process d
 on our behalf solely to operate the App:
 
 - **Shopify** — the platform the App runs on.
-- **[HOSTING PROVIDER — e.g. Fly.io]** — application hosting and database services.
+- **Fly.io** — application hosting and database services.
 
 These providers are bound to use the data only to provide their services to us.
 
@@ -94,15 +94,15 @@ is completely secure, and we cannot guarantee absolute security.
 
 ## 9. International data transfers
 
-The App's data may be processed in [COUNTRY/REGION OF HOSTING]. Where required, we
-rely on appropriate safeguards for any cross-border transfer of data.
+The App's data is processed in the United States. Where required, we rely on
+appropriate safeguards for any cross-border transfer of data.
 
 ## 10. Your rights
 
 Depending on your jurisdiction, you may have rights to access, correct, or delete the
 information we hold about your store. To exercise these rights, contact us at
-[SUPPORT EMAIL]. You can also delete all stored settings at any time by uninstalling
-the App.
+admin@digitalmayhem.vip. You can also delete all stored settings at any time by
+uninstalling the App.
 
 ## 11. Children's privacy
 
@@ -120,5 +120,5 @@ App or to your contact email.
 Questions about this Policy or our data practices can be directed to:
 
 **Digital Mayhem IO, LLC**
-[SUPPORT EMAIL]
-[BUSINESS ADDRESS]
+admin@digitalmayhem.vip
+1025 S Sherbourne Dr, Unit 4, Los Angeles, CA 90035
